@@ -1,5 +1,8 @@
 ## ignoring by default
 .DS_Store
+.claude/
+docs/
+
 .ipynb_checkpoints/
 *.csv
 *.json
@@ -28,6 +31,7 @@
 auth.json
 auth.txt
 node_modules/
+package-lock.json
 features/
 .Rproj.user
 
