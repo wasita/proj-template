@@ -1,6 +1,9 @@
+# experiments
+
 Directory to contain experiment code (e.g., HTML/CSS/JavaScript) for this project.
 
-### Checklist for starting data collection on new web experiment
+## Checklist for starting data collection on new web experiment
+
 - Complete your OSF pre-registration worksheet
 - Make sure that data is being saved correctly by drafting your analysis notebook
 - Write instructions

@@ -1,3 +1,5 @@
+# analysis
+
 The `analysis` subdirectory contains notebooks and scripts for analyzing data. 
 
 For new projects, plain-text [quarto](https://quarto.org/) notebooks are recommended.

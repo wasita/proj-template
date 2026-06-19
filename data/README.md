@@ -1,3 +1,5 @@
+# data
+
 The `data` sub-directory contains the output of experiments and model simulations, which serve as input to analyses.
 
 Every study will have some 'raw' data (i.e. in the format it was in when it was exported) as well as some processed or 'clean' data.
